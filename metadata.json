@@ -1,0 +1,6 @@
+{
+  "name": "Nisha Academy",
+  "description": "Premium coaching institute in Vikaspuri, Delhi supplying high-quality academic coaching and entrance preparation since 2003.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
